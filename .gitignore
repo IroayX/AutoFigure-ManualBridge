@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+
+# Runtime outputs
+outputs/*
+!outputs/.gitkeep
+uploads/*
+!uploads/.gitkeep
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
